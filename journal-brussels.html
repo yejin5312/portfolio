@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Souvenir Words | Brussels — Yejin Lee</title>
+  <meta name="description" content="Yejin Lee — travel sketches and illustrations.">
+  <meta name="robots" content="noindex">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" type="image/png" sizes="512x512" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- 상단 바: site.js 에서 모든 페이지 공통으로 불러옵니다 -->
+  <script src="site.js" data-slot="header"></script>
+
+  <!-- JOURNAL · 브뤼셀 상세 (테스트 페이지)
+       이미지: images/journal/brussels/journal-brussels-01.jpg (맨 위 큰 사진), journal-brussels-02.jpg ~ 05.jpg (아래 그림들)
+       한 줄(<figure>)이 그림 1장 + 문장이에요. 문장이 없으면 그림만 나와요. -->
+  <main class="jn jd">
+    <header class="jd__head">
+      <h1 class="jd__title">Souvenir Words | Brussels</h1>
+      <p class="jd__date">18.Jul.2025 - 19.Jul.2025</p>
+      <!-- 소개글 -->
+      <p class="jd__intro">Two days in Brussels, and a few kind words in French.<br>From a city hall to a hilltop garden,<br>strangers left their wishes beside my drawings.<br>I kept every one of them.</p>
+    </header>
+
+    <figure class="jd__hero">
+      <img src="images/journal/brussels/journal-brussels-01.jpg" alt="Souvenir Words | Brussels" onerror="this.style.display='none'">
+    </figure>
+
+    <div class="jd__list">
+      <figure class="jd__row jd__row--l" style="--r:5 / 7">
+        <div class="jd__img"><img src="images/journal/brussels/journal-brussels-02.jpg" alt="Brussels 02" loading="lazy" onerror="this.style.display='none'"></div>
+        <div class="jd__txt"><p class="jd__q">&ldquo;Always follow your dreams, you&rsquo;ll do it someday.&rdquo;</p><p class="jd__by">C&eacute;dric, Le Marmiton &middot; 19.Jul.2025</p></div>
+      </figure>
+      <figure class="jd__row jd__row--r" style="--r:5 / 7">
+        <div class="jd__img"><img src="images/journal/brussels/journal-brussels-03.jpg" alt="Brussels 03" loading="lazy" onerror="this.style.display='none'"></div>
+        <div class="jd__txt"><p class="jd__q">&ldquo;Brussels vie&rdquo;</p><p class="jd__by">Haron, H&ocirc;tel de Ville &middot; 18.Jul.2025</p><div class="jd__gap"></div><p class="jd__q">&ldquo;Bruxelles ma belle&rdquo;</p><p class="jd__by">Bilal, H&ocirc;tel de Ville &middot; 18.Jul.2025</p></div>
+      </figure>
+      <figure class="jd__row jd__row--l" style="--r:5 / 7">
+        <div class="jd__img"><img src="images/journal/brussels/journal-brussels-04.jpg" alt="Brussels 04" loading="lazy" onerror="this.style.display='none'"></div>
+        <div class="jd__txt"><p class="jd__q">&ldquo;Personne ne peut fermer les portes que Dieu nous a ouvertes.&rdquo;</p><p class="jd__tr">No one can close the doors that God has opened for us.</p><p class="jd__by">Tenkou, Mont des Arts &middot; 19.Jul.2025</p><div class="jd__gap"></div><p class="jd__q">&ldquo;Sois qui tu es tous les jours, car le monde n&rsquo;est que mascarade, alors au moins toi, sois vrai&nbsp;!&rdquo;</p><p class="jd__tr">Be who you are every day &mdash; the world is just a masquerade, so at least you, be real!</p><p class="jd__by">COZY, Mont des Arts &middot; 19.Jul.2025</p></div>
+      </figure>
+      <figure class="jd__row jd__row--r" style="--r:5 / 7">
+        <div class="jd__img"><img src="images/journal/brussels/journal-brussels-05.jpg" alt="Brussels 05" loading="lazy" onerror="this.style.display='none'"></div>
+        <div class="jd__txt"></div>
+      </figure>
+    </div>
+
+    <!-- 하단 스냅 사진: 옆으로 스와이프 (PC는 마우스로 끌기). 이미지: journal-brussels-photo-01.jpg ~ 06.jpg -->
+    <div class="jd__stripwrap">
+      <button type="button" class="jd__nav jd__nav--prev" aria-label="이전 사진"><svg viewBox="0 0 40 12" width="28" height="9" aria-hidden="true"><path d="M40 6H2M8 1L2 6l6 5" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <button type="button" class="jd__nav jd__nav--next" aria-label="다음 사진"><svg viewBox="0 0 40 12" width="28" height="9" aria-hidden="true"><path d="M0 6h38M32 1l6 5-6 5" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    <div class="jd__strip" tabindex="0" aria-label="Brussels snapshots">
+      <div class="jd__s" style="--r:3 / 2"><img src="images/journal/brussels/journal-brussels-photo-01.jpg" alt="Brussels snapshot 1" loading="lazy" draggable="false" onerror="this.style.display='none';this.parentNode.classList.add('is-missing')"></div>
+      <div class="jd__s" style="--r:3 / 2"><img src="images/journal/brussels/journal-brussels-photo-02.jpg" alt="Brussels snapshot 2" loading="lazy" draggable="false" onerror="this.style.display='none';this.parentNode.classList.add('is-missing')"></div>
+      <div class="jd__s" style="--r:2 / 3"><img src="images/journal/brussels/journal-brussels-photo-03.jpg" alt="Brussels snapshot 3" loading="lazy" draggable="false" onerror="this.style.display='none';this.parentNode.classList.add('is-missing')"></div>
+      <div class="jd__s" style="--r:3 / 2"><img src="images/journal/brussels/journal-brussels-photo-04.jpg" alt="Brussels snapshot 4" loading="lazy" draggable="false" onerror="this.style.display='none';this.parentNode.classList.add('is-missing')"></div>
+      <div class="jd__s" style="--r:3 / 2"><img src="images/journal/brussels/journal-brussels-photo-05.jpg" alt="Brussels snapshot 5" loading="lazy" draggable="false" onerror="this.style.display='none';this.parentNode.classList.add('is-missing')"></div>
+      <div class="jd__s" style="--r:3 / 2"><img src="images/journal/brussels/journal-brussels-photo-06.jpg" alt="Brussels snapshot 6" loading="lazy" draggable="false" onerror="this.style.display='none';this.parentNode.classList.add('is-missing')"></div>
+    </div>
+    </div>
+
+    <!-- 이전/다음 도시 이동 -->
+    <nav class="jd__pager" aria-label="다른 도시">
+      <a class="jd__pg jd__pg--prev" href="journal-paris.html">
+        <svg viewBox="0 0 40 12" width="28" height="9" aria-hidden="true"><path d="M40 6H2M8 1L2 6l6 5" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span class="jd__pg-t"><span class="jd__pg-l">Previous</span>Paris, France</span>
+      </a>
+      <a class="jd__pg jd__pg--next" href="journal-ghent.html">
+        <span class="jd__pg-t"><span class="jd__pg-l">Next</span>Ghent, Belgium</span>
+        <svg viewBox="0 0 40 12" width="28" height="9" aria-hidden="true"><path d="M0 6h38M32 1l6 5-6 5" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </nav>
+  </main>
+
+  <!-- 하단 정보 바: site.js 에서 모든 페이지 공통으로 불러옵니다 -->
+  <script src="site.js" data-slot="footer"></script>
+</body>
+</html>
