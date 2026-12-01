@@ -1053,3 +1053,6 @@ a { color: inherit; text-decoration: none; }
 
 /* 저널 문장·번역·이름 줄바꿈: 한 단어만 외롭게 내려가지 않게 */
 .jd__tr, .jd__by, .jd__intro { text-wrap: pretty; }
+
+/* 영어 해석은 이탤릭으로 */
+.jd__tr { font-style: italic; }
