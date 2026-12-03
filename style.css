@@ -764,6 +764,7 @@ a { color: inherit; text-decoration: none; }
 .pj-swatches { --sw: calc(var(--pj-cap) * 0.075); --ck: calc(var(--pj-cap) * 0.3); display: flex; gap: calc(var(--u) * 0.4); }
 .pj-sw { width: 20px; height: 20px; padding: 0; border-radius: 50%; border: var(--sw) solid #9a9a9a; background: #fff; cursor: pointer; position: relative; box-sizing: border-box; outline: 0; }
 .pj-sw--clear { background: #eee; }
+.pj-sw--purple { background: #b7a0d8; }
 .pj-sw--clear::after { content: ""; position: absolute; left: 50%; top: 50%; width: 100%; height: var(--sw); background: #9a9a9a; transform: translate(-50%, -50%) rotate(-48deg); }
 /* 선택 표시: 체크 */
 .pj-sw--clear.is-on::after { display: none; }
