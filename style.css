@@ -1057,3 +1057,11 @@ a { color: inherit; text-decoration: none; }
 
 /* 영어 해석은 이탤릭으로 */
 .jd__tr { font-style: italic; }
+
+/* GYEOP: 컵·접시 라인 드로잉 가로 이미지 (1201 x 243) */
+.pj-wide--line { margin-top: calc(var(--u) * 7.5); aspect-ratio: 1201 / 243; }
+.pj-wide--line + .pj-trio--tall { margin-top: calc(var(--u) * 9); }
+@media (max-width: 700px) {
+  .pj-wide--line { margin-top: 40px; }
+  .pj-wide--line + .pj-trio--tall { margin-top: 40px; }
+}
