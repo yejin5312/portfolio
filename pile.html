@@ -26,8 +26,8 @@
   <script src="site.js" data-slot="header"></script>
 
   <!--
-    이미지는 images/pile 폴더에 pile-01 ~ pile-15 로 넣어주세요. (위에서 아래, 왼쪽에서 오른쪽 순서)
-    02 번만 .png, 나머지는 .jpg
+    이미지는 images/pile 폴더에 pile-01 ~ pile-17 로 넣어주세요. (위에서 아래, 왼쪽에서 오른쪽 순서)
+    02, 12 번만 .png, 나머지는 .jpg (라인 도면은 pile-line.jpg)
   -->
   <main class="pj">
 
@@ -66,43 +66,51 @@
       <figure class="pj-ph r34"><img src="images/pile/pile-04.jpg" alt="평면 도면" loading="lazy" onerror="this.style.display='none'"></figure>
     </section>
 
-    <!-- 5. 지그재그 배치 (왼쪽 세로 / 오른쪽 가로 번갈아) -->
-    <section class="pj-zag">
-      <figure class="pj-ph pj-zag__a r34"><img src="images/pile/pile-05.jpg" alt="쌓인 트레이" loading="lazy" onerror="this.style.display='none'"></figure>
-      <figure class="pj-ph pj-zag__b"><img src="images/pile/pile-06.jpg" alt="트레이 모서리 이음 디테일" loading="lazy" onerror="this.style.display='none'"></figure>
-      <figure class="pj-ph pj-zag__c r34"><img src="images/pile/pile-07.jpg" alt="쌓인 나무 벤치 레퍼런스" loading="lazy" onerror="this.style.display='none'"></figure>
-      <figure class="pj-ph pj-zag__d"><img src="images/pile/pile-08.jpg" alt="선반 위에 쌓인 책" loading="lazy" onerror="this.style.display='none'"></figure>
+    <!-- 5. 지그재그 배치 (왼쪽/오른쪽 번갈아, 7장) · pile-05 ~ 11 -->
+    <section class="pj-zigp">
+      <figure class="pj-ph"><img src="images/pile/pile-05.jpg" alt="트레이를 올리는 손" loading="lazy" onerror="this.style.display='none'"></figure>
+      <figure class="pj-ph"><img src="images/pile/pile-06.jpg" alt="서랍에 책을 넣는 손" loading="lazy" onerror="this.style.display='none'"></figure>
+      <figure class="pj-ph"><img src="images/pile/pile-07.jpg" alt="트레이 배치 구성" loading="lazy" onerror="this.style.display='none'"></figure>
+      <figure class="pj-ph"><img src="images/pile/pile-08.jpg" alt="트레이 모서리 이음 디테일" loading="lazy" onerror="this.style.display='none'"></figure>
+      <figure class="pj-ph"><img src="images/pile/pile-09.jpg" alt="소파 옆에 놓인 PILE" loading="lazy" onerror="this.style.display='none'"></figure>
+      <figure class="pj-ph"><img src="images/pile/pile-10.jpg" alt="소파 옆 PILE 전경" loading="lazy" onerror="this.style.display='none'"></figure>
+      <figure class="pj-ph"><img src="images/pile/pile-11.jpg" alt="서 있는 사람과 PILE" loading="lazy" onerror="this.style.display='none'"></figure>
     </section>
 
-    <!-- 6. 사진 두 장 -->
-    <section class="pj-pair pj-pair--lg pj-pair--swipe">
-      <figure class="pj-ph r34"><img src="images/pile/pile-09.jpg" alt="PILE 사진 1" loading="lazy" onerror="this.style.display='none'"></figure>
-      <figure class="pj-ph r34"><img src="images/pile/pile-10.jpg" alt="PILE 사진 2" loading="lazy" onerror="this.style.display='none'"></figure>
-    </section>
-
-    <!-- 7. 제작 과정 -->
-    <section class="pj-trio pj-trio--tall">
-      <figure class="pj-ph"><img src="images/pile/pile-11.jpg" alt="목재 접합 작업" loading="lazy" onerror="this.style.display='none'"></figure>
-      <figure class="pj-ph"><img src="images/pile/pile-12.jpg" alt="가죽 소재" loading="lazy" onerror="this.style.display='none'"></figure>
-      <figure class="pj-ph"><img src="images/pile/pile-13.jpg" alt="조립 작업" loading="lazy" onerror="this.style.display='none'"></figure>
-    </section>
-
-    <figure class="pj-process pj-process--hol">
-      <img src="images/pile/pile-14.jpg" alt="제작 과정 도식 1" loading="lazy" onerror="this.style.display='none'">
+    <!-- 6. 스케치 시트 (images/pile/pile-12.png) -->
+    <figure class="pj-sketch pj-sketch--wide pj-sketch--pile">
+      <img src="images/pile/pile-12.png" alt="스케치 모음" loading="lazy" onerror="this.style.display='none'">
     </figure>
-    <figure class="pj-process pj-process--lg">
-      <img src="images/pile/pile-15.jpg" alt="제작 과정 도식 2" loading="lazy" onerror="this.style.display='none'">
+
+    <!-- 7. 가로로 긴 도면 이미지 (images/pile/pile-line.jpg) -->
+    <figure class="pj-ph pj-wide pj-wide--pline">
+      <img src="images/pile/pile-line.jpg" alt="PILE 정면·측면·평면 라인 드로잉" loading="lazy" onerror="this.style.display='none'">
+    </figure>
+
+    <!-- 8. 제작 과정 -->
+    <section class="pj-trio pj-trio--tall">
+      <figure class="pj-ph"><img src="images/pile/pile-13.jpg" alt="목재 접합 작업" loading="lazy" onerror="this.style.display='none'"></figure>
+      <figure class="pj-ph"><img src="images/pile/pile-14.jpg" alt="가죽 소재" loading="lazy" onerror="this.style.display='none'"></figure>
+      <figure class="pj-ph"><img src="images/pile/pile-15.jpg" alt="조립 작업" loading="lazy" onerror="this.style.display='none'"></figure>
+    </section>
+
+    <figure class="pj-ph pj-wide pj-wide--pgray">
+      <img src="images/pile/pile-16.jpg" alt="흑백 목재 부품 작업대" loading="lazy" onerror="this.style.display='none'">
+    </figure>
+
+    <figure class="pj-process pj-process--pile">
+      <img src="images/pile/pile-17.jpg" alt="흑백 전시 공간의 PILE" loading="lazy" onerror="this.style.display='none'">
     </figure>
 
     <!-- 이전/다음 프로젝트 (WORKS 순서대로, 마지막 다음은 첫 프로젝트로 이어져요) -->
     <nav class="pn" aria-label="다른 프로젝트">
-      <a class="pn__item pn__item--prev" href="holiday2026.html" aria-label="이전 프로젝트: HOLIDAY 2026 | ORNAMENT">
-        <div class="pn__img" style="background:#1a1a1a"><img src="images/holiday2026.png" alt="HOLIDAY 2026 | ORNAMENT" loading="lazy" onerror="this.style.display='none'"><span class="pn__name">HOLIDAY 2026 | ORNAMENT</span></div>
-        <div class="pn__lab"><svg viewBox="0 0 40 12" width="28" height="9" aria-hidden="true"><path d="M40 6H2M8 1L2 6l6 5" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="pn__l">Previous<span class="pn__n"> · HOLIDAY 2026 | ORNAMENT</span></span></div>
+      <a class="pn__item pn__item--prev" href="o-nest.html" aria-label="이전 프로젝트: O-NEST | LIGHTING">
+        <div class="pn__img" style="background:#1a1a1a"><img src="images/work-03.png" alt="O-NEST | LIGHTING" loading="lazy" onerror="this.style.display='none'"><span class="pn__name">O-NEST | LIGHTING</span></div>
+        <div class="pn__lab"><svg viewBox="0 0 40 12" width="28" height="9" aria-hidden="true"><path d="M40 6H2M8 1L2 6l6 5" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="pn__l">Previous<span class="pn__n"> · O-NEST | LIGHTING</span></span></div>
       </a>
-      <a class="pn__item pn__item--next" href="gyeop.html" aria-label="다음 프로젝트: GYEOP | TABLEWARE">
-        <div class="pn__img" style="background:var(--placeholder)"><img src="images/gyeop.png" alt="GYEOP | TABLEWARE" loading="lazy" onerror="this.style.display='none'"><span class="pn__name">GYEOP | TABLEWARE</span></div>
-        <div class="pn__lab"><span class="pn__l">Next<span class="pn__n"> · GYEOP | TABLEWARE</span></span><svg viewBox="0 0 40 12" width="28" height="9" aria-hidden="true"><path d="M0 6h38M32 1l6 5-6 5" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      <a class="pn__item pn__item--next" href="holiday2026.html" aria-label="다음 프로젝트: HOLIDAY 2026 | ORNAMENT">
+        <div class="pn__img" style="background:#1a1a1a"><img src="images/holiday2026.png" alt="HOLIDAY 2026 | ORNAMENT" loading="lazy" onerror="this.style.display='none'"><span class="pn__name">HOLIDAY 2026 | ORNAMENT</span></div>
+        <div class="pn__lab"><span class="pn__l">Next<span class="pn__n"> · HOLIDAY 2026 | ORNAMENT</span></span><svg viewBox="0 0 40 12" width="28" height="9" aria-hidden="true"><path d="M0 6h38M32 1l6 5-6 5" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
       </a>
     </nav>
   </main>
